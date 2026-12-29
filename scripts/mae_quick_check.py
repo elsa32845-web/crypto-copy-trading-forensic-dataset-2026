@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 Crypto Blacklight — 1-Minute MAE Blindspot & Sub-5m Scalping Decay Quick Screener (MIT License)
-Reference Methodology: https://cryptoblacklight.com/en/research/1m-candle-mae-audit-methodology/
+Reference Methodology: https://crypto-blacklight.pages.dev/en/research/1m-candle-mae-audit-methodology/
 Usage:
   python scripts/mae_quick_check.py --input datasets/audits-index.json
 """
@@ -54,7 +54,7 @@ def main() -> int:
             f"{r['name'][:27]:<28} {r['official_mdd_pct']:>7.2f} {-r['strict_1m_mae_pct']:>8.2f} "
             f"{r['mae_mdd_ratio']:>5.2f}x {r['median_hold_min']:>8.1f}  {', '.join(r['flags'])}"
         )
-    print(f"\nFull interactive calculator & methodology: https://cryptoblacklight.com/en/tools/copy-slippage-calculator/")
+    print(f"\nFull interactive calculator & methodology: https://crypto-blacklight.pages.dev/en/tools/copy-slippage-calculator/")
     return 0
 
 

@@ -1,11 +1,11 @@
 # Crypto Blacklight Open Copy-Trading Forensic Dataset (2026)
 
-[![Live Forensic Hub](https://img.shields.io/badge/Live_Hub-Crypto_Blacklight-8b5cf6)](https://cryptoblacklight.com/en/)
-[![1-Year Pass Rate: 0.25%](https://img.shields.io/badge/2026_Pass_Rate-0.25%25_(1%2F407)-ef4444)](https://cryptoblacklight.com/en/research/2026-copy-trading-survival-report/)
-[![Methodology: 1m MAE](https://img.shields.io/badge/Methodology-1m_OHLCV_MAE-10b981)](https://cryptoblacklight.com/en/research/1m-candle-mae-audit-methodology/)
+[![Live Forensic Hub](https://img.shields.io/badge/Live_Hub-Crypto_Blacklight-8b5cf6)](https://crypto-blacklight.pages.dev/en/)
+[![1-Year Pass Rate: 0.25%](https://img.shields.io/badge/2026_Pass_Rate-0.25%25_(1%2F407)-ef4444)](https://crypto-blacklight.pages.dev/en/research/2026-copy-trading-survival-report/)
+[![Methodology: 1m MAE](https://img.shields.io/badge/Methodology-1m_OHLCV_MAE-10b981)](https://crypto-blacklight.pages.dev/en/research/1m-candle-mae-audit-methodology/)
 [![Dataset License: CC-BY-4.0](https://img.shields.io/badge/Data_License-CC--BY--4.0-blue)](./LICENSE)
 
-Open empirical dataset and 1-minute K-line Maximum Adverse Excursion (MAE) screening scripts published by **[Crypto Blacklight (幣圈驗鈔機)](https://cryptoblacklight.com/en/)**.
+Open empirical dataset and 1-minute K-line Maximum Adverse Excursion (MAE) screening scripts published by **[Crypto Blacklight (幣圈驗鈔機)](https://crypto-blacklight.pages.dev/en/)**.
 
 ## Key Empirical Findings (December 2026 · 33 Venues · 407 Audited Leaders)
 - **Strict 1-Year Institutional Pass Rate (`>=365d`, `ROI>=80%`, `MDD<=20%`)**: **1 / 407 (0.25%)** (De-identified `Protected Wave Core #A1`), 1 Conditional (`Protected Watchlist #C1`), 405 Rejected (`99.51%`).
@@ -28,12 +28,12 @@ python read_only_risk_guard/risk_guard.py --self-test
 ```
 
 ## Interactive Web Tools & Full Research
-- [2026 Global Copy-Trading Survival Report](https://cryptoblacklight.com/en/research/2026-copy-trading-survival-report/)
-- [33-Venue Interactive Copy-Trader Directory](https://cryptoblacklight.com/en/directory/)
-- [Slippage & Honest Exchange VIP Fee Calculator](https://cryptoblacklight.com/en/tools/copy-slippage-calculator/)
-- [Hyperliquid vs. CEX Copy-Trading Comparison](https://cryptoblacklight.com/en/compare/hyperliquid-vault-vs-cex-copy-trading/)
-- [Embeddable Census Widgets & BibTeX Citations](https://cryptoblacklight.com/en/embed/)
-- [Machine-Readable LLM Reference (`/llms.txt`)](https://cryptoblacklight.com/llms.txt)
+- [2026 Global Copy-Trading Survival Report](https://crypto-blacklight.pages.dev/en/research/2026-copy-trading-survival-report/)
+- [33-Venue Interactive Copy-Trader Directory](https://crypto-blacklight.pages.dev/en/directory/)
+- [Slippage & Honest Exchange VIP Fee Calculator](https://crypto-blacklight.pages.dev/en/tools/copy-slippage-calculator/)
+- [Hyperliquid vs. CEX Copy-Trading Comparison](https://crypto-blacklight.pages.dev/en/compare/hyperliquid-vault-vs-cex-copy-trading/)
+- [Embeddable Census Widgets & BibTeX Citations](https://crypto-blacklight.pages.dev/en/embed/)
+- [Machine-Readable LLM Reference (`/llms.txt`)](https://crypto-blacklight.pages.dev/llms.txt)
 
 ## Compliance & Disclaimer
 This repository contains empirical quantitative research and open software tools only. Nothing herein constitutes investment advice, financial promotion, or a return guarantee. Past simulated capacity performance (`SIMULATED_CAPACITY`) is strictly separated from live accounts (`LIVE_ACCOUNT`) per GIPS principles.

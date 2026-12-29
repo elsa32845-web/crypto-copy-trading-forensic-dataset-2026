@@ -21,12 +21,12 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://cryptoblacklight.com/en/research/2026-copy-trading-survival-report/",
+      "identifier": "https://crypto-blacklight.pages.dev/en/research/2026-copy-trading-survival-report/",
       "relation": "isSupplementTo",
       "scheme": "url"
     },
     {
-      "identifier": "https://cryptoblacklight.com/en/research/1m-candle-mae-audit-methodology/",
+      "identifier": "https://crypto-blacklight.pages.dev/en/research/1m-candle-mae-audit-methodology/",
       "relation": "isDocumentedBy",
       "scheme": "url"
     }

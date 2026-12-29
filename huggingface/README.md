@@ -20,7 +20,7 @@ tags:
 
 # Crypto Blacklight 2026 Global Copy-Trading Forensic Dataset (33 Venues · 407 Leaders)
 
-Published under **CC-BY-4.0** by **[Crypto Blacklight (幣圈驗鈔機)](https://cryptoblacklight.com/en/)**.
+Published under **CC-BY-4.0** by **[Crypto Blacklight (幣圈驗鈔機)](https://crypto-blacklight.pages.dev/en/)**.
 
 ## Highlights
 - **1-Year Institutional Pass Rate (`>=365d`, `ROI>=80%`, `MDD<=20%`)**: `1 / 407 (0.25%)`
@@ -33,6 +33,6 @@ Published under **CC-BY-4.0** by **[Crypto Blacklight (幣圈驗鈔機)](https:/
 - `audits-index.json` — Deep 1-minute K-line replayed benchmark records.
 
 ## Citation & Tools
-- Full 2026 Survival Report: https://cryptoblacklight.com/en/research/2026-copy-trading-survival-report/
-- 1-Minute K-Line MAE Methodology: https://cryptoblacklight.com/en/research/1m-candle-mae-audit-methodology/
-- Slippage & Honest VIP Fee Calculator: https://cryptoblacklight.com/en/tools/copy-slippage-calculator/
+- Full 2026 Survival Report: https://crypto-blacklight.pages.dev/en/research/2026-copy-trading-survival-report/
+- 1-Minute K-Line MAE Methodology: https://crypto-blacklight.pages.dev/en/research/1m-candle-mae-audit-methodology/
+- Slippage & Honest VIP Fee Calculator: https://crypto-blacklight.pages.dev/en/tools/copy-slippage-calculator/

@@ -26,7 +26,7 @@
         "median_hold_minutes": 1440.0
       },
       "risk_flags": [],
-      "url": "https://cryptoblacklight.com/en/audits/hl-convexity-benchmark/"
+      "url": "https://crypto-blacklight.pages.dev/en/audits/hl-convexity-benchmark/"
     },
     {
       "slug": "alpha-hunter-2026-4993",
@@ -53,7 +53,7 @@
       "risk_flags": [
         "SHORT_TRACK_RECORD_UNDER_180D"
       ],
-      "url": "https://cryptoblacklight.com/en/audits/alpha-hunter-2026-4993/"
+      "url": "https://crypto-blacklight.pages.dev/en/audits/alpha-hunter-2026-4993/"
     },
     {
       "slug": "star-community-yiqin-5328",
@@ -82,7 +82,7 @@
         "NEGATIVE_EV_OR_ASYMMETRIC_PAYOFF",
         "SUB_5M_SCALPING_SLIPPAGE"
       ],
-      "url": "https://cryptoblacklight.com/en/audits/star-community-yiqin-5328/"
+      "url": "https://crypto-blacklight.pages.dev/en/audits/star-community-yiqin-5328/"
     },
     {
       "slug": "xuanming-elders-2768",
@@ -110,7 +110,7 @@
         "EXTREME_LEVERAGE_OVER_50X",
         "SUB_5M_SCALPING_SLIPPAGE"
       ],
-      "url": "https://cryptoblacklight.com/en/audits/xuanming-elders-2768/"
+      "url": "https://crypto-blacklight.pages.dev/en/audits/xuanming-elders-2768/"
     },
     {
       "slug": "sea-ark-0416",
@@ -141,7 +141,7 @@
         "SUB_5M_SCALPING_SLIPPAGE",
         "SHORT_TRACK_RECORD_UNDER_180D"
       ],
-      "url": "https://cryptoblacklight.com/en/audits/sea-ark-0416/"
+      "url": "https://crypto-blacklight.pages.dev/en/audits/sea-ark-0416/"
     },
     {
       "slug": "martingale-no1-9648",
@@ -174,7 +174,7 @@
         "SUB_5M_SCALPING_SLIPPAGE",
         "SHORT_TRACK_RECORD_UNDER_180D"
       ],
-      "url": "https://cryptoblacklight.com/en/audits/martingale-no1-9648/"
+      "url": "https://crypto-blacklight.pages.dev/en/audits/martingale-no1-9648/"
     }
   ],
   "census_case_studies": [
@@ -188,7 +188,7 @@
       "mdd_pct": 21.9,
       "aum_usd": 11097741.69,
       "copier_pnl_usd": 8191001.7,
-      "url": "https://cryptoblacklight.com/en/cases/hyperliquid-protected-signal-a2/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/hyperliquid-protected-signal-a2/"
     },
     {
       "slug": "hyperliquid-bitrocket",
@@ -200,7 +200,7 @@
       "mdd_pct": 3.69,
       "aum_usd": 38097.12,
       "copier_pnl_usd": 10560.4,
-      "url": "https://cryptoblacklight.com/en/cases/hyperliquid-bitrocket/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/hyperliquid-bitrocket/"
     },
     {
       "slug": "hyperliquid-bulbul2dao",
@@ -212,7 +212,7 @@
       "mdd_pct": 64.51,
       "aum_usd": 428763.77,
       "copier_pnl_usd": 283245.0,
-      "url": "https://cryptoblacklight.com/en/cases/hyperliquid-bulbul2dao/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/hyperliquid-bulbul2dao/"
     },
     {
       "slug": "hyperliquid-gucky-4coin",
@@ -224,7 +224,7 @@
       "mdd_pct": 2.5,
       "aum_usd": 14121.23,
       "copier_pnl_usd": 2018.15,
-      "url": "https://cryptoblacklight.com/en/cases/hyperliquid-gucky-4coin/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/hyperliquid-gucky-4coin/"
     },
     {
       "slug": "hyperliquid-ethbotic",
@@ -236,7 +236,7 @@
       "mdd_pct": 0.31,
       "aum_usd": 11448.95,
       "copier_pnl_usd": 3362.58,
-      "url": "https://cryptoblacklight.com/en/cases/hyperliquid-ethbotic/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/hyperliquid-ethbotic/"
     },
     {
       "slug": "hyperliquid-passivbot-canon",
@@ -248,7 +248,7 @@
       "mdd_pct": 9.04,
       "aum_usd": 47502.24,
       "copier_pnl_usd": 10488.67,
-      "url": "https://cryptoblacklight.com/en/cases/hyperliquid-passivbot-canon/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/hyperliquid-passivbot-canon/"
     },
     {
       "slug": "hyperliquid-buyback-spread",
@@ -260,7 +260,7 @@
       "mdd_pct": 47.34,
       "aum_usd": 23650.06,
       "copier_pnl_usd": 25552.01,
-      "url": "https://cryptoblacklight.com/en/cases/hyperliquid-buyback-spread/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/hyperliquid-buyback-spread/"
     },
     {
       "slug": "hyperliquid-citadel",
@@ -272,7 +272,7 @@
       "mdd_pct": 23.92,
       "aum_usd": 656442.24,
       "copier_pnl_usd": 408138.69,
-      "url": "https://cryptoblacklight.com/en/cases/hyperliquid-citadel/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/hyperliquid-citadel/"
     },
     {
       "slug": "binance-protected-watchlist-c1",
@@ -284,7 +284,7 @@
       "mdd_pct": 19.88,
       "aum_usd": 2429.7,
       "copier_pnl_usd": 0.0,
-      "url": "https://cryptoblacklight.com/en/cases/binance-protected-watchlist-c1/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/binance-protected-watchlist-c1/"
     },
     {
       "slug": "binance-btcba-spot",
@@ -296,7 +296,7 @@
       "mdd_pct": 7.49,
       "aum_usd": 251971.19,
       "copier_pnl_usd": -4367.07,
-      "url": "https://cryptoblacklight.com/en/cases/binance-btcba-spot/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/binance-btcba-spot/"
     },
     {
       "slug": "binance-shaker1994",
@@ -308,7 +308,7 @@
       "mdd_pct": 65.54,
       "aum_usd": 29031.08,
       "copier_pnl_usd": -2416.66,
-      "url": "https://cryptoblacklight.com/en/cases/binance-shaker1994/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/binance-shaker1994/"
     },
     {
       "slug": "binance-10-legs",
@@ -320,7 +320,7 @@
       "mdd_pct": 29.96,
       "aum_usd": 2098.42,
       "copier_pnl_usd": 27.64,
-      "url": "https://cryptoblacklight.com/en/cases/binance-10-legs/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/binance-10-legs/"
     },
     {
       "slug": "okx-shallow-pair-frog",
@@ -332,7 +332,7 @@
       "mdd_pct": 28.1,
       "aum_usd": 576069.47,
       "copier_pnl_usd": 155839.47,
-      "url": "https://cryptoblacklight.com/en/cases/okx-shallow-pair-frog/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/okx-shallow-pair-frog/"
     },
     {
       "slug": "okx-master-dust",
@@ -344,7 +344,7 @@
       "mdd_pct": 48.4,
       "aum_usd": 54831.35,
       "copier_pnl_usd": -55137.12,
-      "url": "https://cryptoblacklight.com/en/cases/okx-master-dust/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/okx-master-dust/"
     },
     {
       "slug": "okx-to-the-moon-merchant",
@@ -356,7 +356,7 @@
       "mdd_pct": 50.2,
       "aum_usd": 1011078.32,
       "copier_pnl_usd": 1019307.07,
-      "url": "https://cryptoblacklight.com/en/cases/okx-to-the-moon-merchant/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/okx-to-the-moon-merchant/"
     },
     {
       "slug": "bybit-bezari",
@@ -368,7 +368,7 @@
       "mdd_pct": 17.06,
       "aum_usd": 442.0,
       "copier_pnl_usd": -5.03,
-      "url": "https://cryptoblacklight.com/en/cases/bybit-bezari/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/bybit-bezari/"
     },
     {
       "slug": "bybit-cryptofinix",
@@ -380,7 +380,7 @@
       "mdd_pct": 97.43,
       "aum_usd": null,
       "copier_pnl_usd": -1557.07,
-      "url": "https://cryptoblacklight.com/en/cases/bybit-cryptofinix/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/bybit-cryptofinix/"
     },
     {
       "slug": "bitget-agent-gpt6",
@@ -392,7 +392,7 @@
       "mdd_pct": 75.63,
       "aum_usd": 1025.07,
       "copier_pnl_usd": -69148.82,
-      "url": "https://cryptoblacklight.com/en/cases/bitget-agent-gpt6/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/bitget-agent-gpt6/"
     },
     {
       "slug": "bitget-crypto-holder",
@@ -404,7 +404,7 @@
       "mdd_pct": 32.29,
       "aum_usd": 339.16,
       "copier_pnl_usd": -37768.87,
-      "url": "https://cryptoblacklight.com/en/cases/bitget-crypto-holder/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/bitget-crypto-holder/"
     },
     {
       "slug": "paradex-l2vehome02",
@@ -416,7 +416,7 @@
       "mdd_pct": 19.15,
       "aum_usd": 1699.36,
       "copier_pnl_usd": 658.36,
-      "url": "https://cryptoblacklight.com/en/cases/paradex-l2vehome02/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/paradex-l2vehome02/"
     },
     {
       "slug": "etoro-iolostanel",
@@ -428,7 +428,7 @@
       "mdd_pct": 21.63,
       "aum_usd": 341399.17,
       "copier_pnl_usd": 46703.41,
-      "url": "https://cryptoblacklight.com/en/cases/etoro-iolostanel/"
+      "url": "https://crypto-blacklight.pages.dev/en/cases/etoro-iolostanel/"
     }
   ]
 }

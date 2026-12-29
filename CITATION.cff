@@ -4,12 +4,12 @@ message: "If you use this dataset or screening script in research, media, or qua
 type: dataset
 authors:
   - name: "Crypto Blacklight Forensic Research Lab"
-    website: "https://cryptoblacklight.com/en/"
+    website: "https://crypto-blacklight.pages.dev/en/"
 date-released: "2026-12-29"
 version: "3.0.0"
 license: CC-BY-4.0
-url: "https://cryptoblacklight.com/en/research/2026-copy-trading-survival-report/"
-repository-code: "https://github.com/crypto-blacklight"
+url: "https://crypto-blacklight.pages.dev/en/research/2026-copy-trading-survival-report/"
+repository-code: "https://github.com/elsa32845-web/crypto-copy-trading-forensic-dataset-2026"
 keywords:
   - crypto copy trading
   - maximum adverse excursion
