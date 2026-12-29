@@ -1,0 +1,602 @@
+[
+  {
+    "name": "+convexity",
+    "exchange": "Hyperliquid",
+    "verdict": "PASS",
+    "days": "482",
+    "roi": "98.5%",
+    "mdd": "12.2%",
+    "wr": "N/A",
+    "flags": ""
+  },
+  {
+    "name": "凉鸭战神",
+    "exchange": "Binance",
+    "verdict": "CONDITIONAL",
+    "days": "384",
+    "roi": "367.4%",
+    "mdd": "19.9%",
+    "wr": "52.9%",
+    "flags": "微型資金容量(AUM $2,430<$5,000)"
+  },
+  {
+    "name": "[ Systemic Strategies ] ♾️ HyperGrowth ♾️",
+    "exchange": "Hyperliquid",
+    "verdict": "REJECT",
+    "days": "475",
+    "roi": "270.9%",
+    "mdd": "21.9%",
+    "wr": "N/A",
+    "flags": "回撤超標(21.90%>20%)"
+  },
+  {
+    "name": "BitRocket",
+    "exchange": "Hyperliquid",
+    "verdict": "REJECT",
+    "days": "643",
+    "roi": "60.0%",
+    "mdd": "3.7%",
+    "wr": "N/A",
+    "flags": "近30D年化APR虛高(293.8%)惟真實1Y複利TWR僅60.0% | 關聯錢包同策略兄弟庫爆倉(ETHernal同款Smart DCA暴跌-84.24%/MDD 91.34%) | 報酬不足(60.02%<80%)"
+  },
+  {
+    "name": "Shallow-Pair-Frog",
+    "exchange": "OKX",
+    "verdict": "REJECT",
+    "days": "1131",
+    "roi": "315.9%",
+    "mdd": "28.1%",
+    "wr": "52.9%",
+    "flags": "回撤超標(28.10%>20%)"
+  },
+  {
+    "name": "Exhausted-Gain-Agave",
+    "exchange": "OKX",
+    "verdict": "REJECT",
+    "days": "607",
+    "roi": "785.1%",
+    "mdd": "91.8%",
+    "wr": "45.5%",
+    "flags": "回撤超標(91.80%>20%)"
+  },
+  {
+    "name": "Gucky_4coin_2dot5x",
+    "exchange": "Hyperliquid",
+    "verdict": "REJECT",
+    "days": "699",
+    "roi": "40.8%",
+    "mdd": "2.5%",
+    "wr": "N/A",
+    "flags": "近1Y回撤達標(2.50%<=20%)惟全歷史初期回撤超標(AllTime 63.63%>20%) | 報酬不足(40.84%<80%)"
+  },
+  {
+    "name": "ETHbotic",
+    "exchange": "Hyperliquid",
+    "verdict": "REJECT",
+    "days": "517",
+    "roi": "39.5%",
+    "mdd": "0.3%",
+    "wr": "N/A",
+    "flags": "近30D年化APR虛高(193.5%)惟真實1Y複利TWR僅39.5% | 報酬不足(39.55%<80%)"
+  },
+  {
+    "name": "Solus Capital",
+    "exchange": "Hyperliquid",
+    "verdict": "REJECT",
+    "days": "398",
+    "roi": "30.7%",
+    "mdd": "1.4%",
+    "wr": "N/A",
+    "flags": "報酬不足(30.70%<80%)"
+  },
+  {
+    "name": "Passivbot Canon",
+    "exchange": "Hyperliquid",
+    "verdict": "REJECT",
+    "days": "475",
+    "roi": "41.0%",
+    "mdd": "9.0%",
+    "wr": "N/A",
+    "flags": "近30D年化APR虛高(86.0%)惟真實1Y複利TWR僅41.0% | 報酬不足(40.98%<80%)"
+  },
+  {
+    "name": "Buyback Spread Engine",
+    "exchange": "Hyperliquid",
+    "verdict": "REJECT",
+    "days": "496",
+    "roi": "203.8%",
+    "mdd": "47.3%",
+    "wr": "N/A",
+    "flags": "回撤超標(47.34%>20%)"
+  },
+  {
+    "name": "しねやボケェ！！！",
+    "exchange": "Hyperliquid",
+    "verdict": "REJECT",
+    "days": "965",
+    "roi": "57.2%",
+    "mdd": "13.5%",
+    "wr": "N/A",
+    "flags": "近1Y回撤達標(13.54%<=20%)惟全歷史初期回撤超標(AllTime 29.28%>20%) | 報酬不足(57.22%<80%)"
+  },
+  {
+    "name": "Crypto Plaza Relative Momentum Edge",
+    "exchange": "Hyperliquid",
+    "verdict": "REJECT",
+    "days": "573",
+    "roi": "225.7%",
+    "mdd": "54.3%",
+    "wr": "N/A",
+    "flags": "回撤超標(54.34%>20%)"
+  },
+  {
+    "name": "wmm.club | scalp-hype-long-2x",
+    "exchange": "Hyperliquid",
+    "verdict": "REJECT",
+    "days": "419",
+    "roi": "76.4%",
+    "mdd": "20.3%",
+    "wr": "N/A",
+    "flags": "近30D年化APR虛高(95.3%)惟真實1Y複利TWR僅76.4% | 報酬不足(76.39%<80%) | 回撤超標(20.34%>20%)"
+  },
+  {
+    "name": "Master Dust.",
+    "exchange": "OKX",
+    "verdict": "REJECT",
+    "days": "492",
+    "roi": "173.4%",
+    "mdd": "48.4%",
+    "wr": "53.9%",
+    "flags": "回撤超標(48.40%>20%) | 跟單總虧損($-55,137.12)"
+  },
+  {
+    "name": "Helix",
+    "exchange": "Hyperliquid",
+    "verdict": "REJECT",
+    "days": "433",
+    "roi": "135.7%",
+    "mdd": "39.2%",
+    "wr": "N/A",
+    "flags": "回撤超標(39.18%>20%)"
+  },
+  {
+    "name": "To the Moon Merchant",
+    "exchange": "OKX",
+    "verdict": "REJECT",
+    "days": "1207",
+    "roi": "104.2%",
+    "mdd": "50.2%",
+    "wr": "53.0%",
+    "flags": "回撤超標(50.20%>20%)"
+  },
+  {
+    "name": "Algotoria",
+    "exchange": "OKX",
+    "verdict": "REJECT",
+    "days": "973",
+    "roi": "17.8%",
+    "mdd": "19.4%",
+    "wr": "39.2%",
+    "flags": "報酬不足(17.77%<80%) | 跟單總虧損($-14,091.63)"
+  },
+  {
+    "name": "Xiaoyao Lee",
+    "exchange": "OKX",
+    "verdict": "REJECT",
+    "days": "1427",
+    "roi": "22.5%",
+    "mdd": "42.8%",
+    "wr": "56.0%",
+    "flags": "報酬不足(22.50%<80%) | 回撤超標(42.80%>20%)"
+  },
+  {
+    "name": "GoogleAI",
+    "exchange": "Bitget",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "12383.2%",
+    "mdd": "0.0%",
+    "wr": "0.0%",
+    "flags": "天數不足(0d<365d) | 跟單總虧損($-11,620.38)"
+  },
+  {
+    "name": "Crypto-Holder",
+    "exchange": "Bitget",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "30777.1%",
+    "mdd": "32.3%",
+    "wr": "80.0%",
+    "flags": "天數不足(0d<365d) | 回撤超標(32.29%>20%) | 跟單總虧損($-37,768.87)"
+  },
+  {
+    "name": "GoldWind",
+    "exchange": "Bitget",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "20017.3%",
+    "mdd": "44.8%",
+    "wr": "96.7%",
+    "flags": "天數不足(0d<365d) | 回撤超標(44.79%>20%)"
+  },
+  {
+    "name": "ZERO TO WHALE × AXIONSIGNALS",
+    "exchange": "Bybit",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "4589.8%",
+    "mdd": "29.9%",
+    "wr": "98.4%",
+    "flags": "天數不足(0d<365d) | 回撤超標(29.85%>20%) | 跟單總虧損($-154.96)"
+  },
+  {
+    "name": "warrior2025",
+    "exchange": "Bitget",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "593.3%",
+    "mdd": "4.7%",
+    "wr": "42.9%",
+    "flags": "天數不足(0d<365d) | 跟單總虧損($-24.64)"
+  },
+  {
+    "name": "Agent-GPT6",
+    "exchange": "Bitget",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "8449.0%",
+    "mdd": "75.6%",
+    "wr": "65.6%",
+    "flags": "天數不足(0d<365d) | 回撤超標(75.63%>20%) | 跟單總虧損($-69,148.82)"
+  },
+  {
+    "name": "Capys",
+    "exchange": "BingX",
+    "verdict": "REJECT",
+    "days": "57",
+    "roi": "318.5%",
+    "mdd": "6.0%",
+    "wr": "75.0%",
+    "flags": "偽長線篩選器漏洞(帳號>=360d但真實帶單僅57d) | 天數不足(57d<365d)"
+  },
+  {
+    "name": "Matzi",
+    "exchange": "KuCoin",
+    "verdict": "REJECT",
+    "days": "197",
+    "roi": "462.7%",
+    "mdd": "9.5%",
+    "wr": "N/A",
+    "flags": "平台介面隱藏數值最大回撤MDD% | 天數不足(197d<365d)"
+  },
+  {
+    "name": "Bezari",
+    "exchange": "Bybit",
+    "verdict": "REJECT",
+    "days": "100",
+    "roi": "791.3%",
+    "mdd": "17.1%",
+    "wr": "75.0%",
+    "flags": "疑似多帳號複製矩陣(同簡介同持倉) | 天數不足(100d<365d) | 跟單總虧損($-5.03)"
+  },
+  {
+    "name": "Think twice.",
+    "exchange": "Bybit",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "1531.2%",
+    "mdd": "40.3%",
+    "wr": "88.8%",
+    "flags": "天數不足(0d<365d) | 回撤超標(40.34%>20%) | 跟單總虧損($-47.33)"
+  },
+  {
+    "name": "CryptoTweet",
+    "exchange": "Bybit",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "1336.7%",
+    "mdd": "47.2%",
+    "wr": "87.1%",
+    "flags": "天數不足(0d<365d) | 回撤超標(47.22%>20%) | 跟單總虧損($-217.01)"
+  },
+  {
+    "name": "mr***7@gmail.com",
+    "exchange": "BingX",
+    "verdict": "REJECT",
+    "days": "2",
+    "roi": "259.4%",
+    "mdd": "9.2%",
+    "wr": "90.0%",
+    "flags": "偽長線篩選器漏洞(帳號>=360d但真實帶單僅2d) | 天數不足(2d<365d) | 跟單總虧損($-0.07)"
+  },
+  {
+    "name": "*******800",
+    "exchange": "BingX",
+    "verdict": "REJECT",
+    "days": "3",
+    "roi": "489.4%",
+    "mdd": "18.5%",
+    "wr": "84.8%",
+    "flags": "偽長線篩選器漏洞(帳號>=360d但真實帶單僅3d) | 天數不足(3d<365d) | 跟單總虧損($-22.99)"
+  },
+  {
+    "name": "Sky株式会社",
+    "exchange": "Bitget",
+    "verdict": "REJECT",
+    "days": "350",
+    "roi": "145.0%",
+    "mdd": "9.4%",
+    "wr": "65.5%",
+    "flags": "天數不足(350d<365d)"
+  },
+  {
+    "name": "CryptoFinix",
+    "exchange": "Bybit",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "1457.1%",
+    "mdd": "97.4%",
+    "wr": "71.8%",
+    "flags": "天數不足(0d<365d) | 回撤超標(97.43%>20%) | 跟單總虧損($-1,557.07)"
+  },
+  {
+    "name": "lucky cat",
+    "exchange": "Bybit",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "184.5%",
+    "mdd": "13.6%",
+    "wr": "52.8%",
+    "flags": "天數不足(0d<365d)"
+  },
+  {
+    "name": "Fire Ant",
+    "exchange": "Toobit",
+    "verdict": "REJECT",
+    "days": "15",
+    "roi": "524.1%",
+    "mdd": "40.3%",
+    "wr": "97.7%",
+    "flags": "隱藏自有本金(Assets Masked) | 天數不足(15d<365d) | 回撤超標(40.33%>20%)"
+  },
+  {
+    "name": "ha***e@gmail.com",
+    "exchange": "BingX",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "602.9%",
+    "mdd": "49.5%",
+    "wr": "N/A",
+    "flags": "天數不足(0d<365d) | 回撤超標(49.46%>20%)"
+  },
+  {
+    "name": "无寂",
+    "exchange": "Bitget",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "1869.6%",
+    "mdd": "163.9%",
+    "wr": "62.0%",
+    "flags": "天數不足(0d<365d) | 回撤超標(163.92%>20%)"
+  },
+  {
+    "name": "Trader弘",
+    "exchange": "Bitget",
+    "verdict": "REJECT",
+    "days": "258",
+    "roi": "162.6%",
+    "mdd": "15.8%",
+    "wr": "46.1%",
+    "flags": "天數不足(258d<365d)"
+  },
+  {
+    "name": "CFI BEST",
+    "exchange": "Bitget",
+    "verdict": "REJECT",
+    "days": "180",
+    "roi": "291.9%",
+    "mdd": "28.7%",
+    "wr": "64.6%",
+    "flags": "天數不足(180d<365d) | 回撤超標(28.68%>20%)"
+  },
+  {
+    "name": "AXIØN SIGNALS — TØURNAMENT",
+    "exchange": "Bybit",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "806.0%",
+    "mdd": "87.9%",
+    "wr": "99.1%",
+    "flags": "天數不足(0d<365d) | 回撤超標(87.88%>20%) | 跟單總虧損($-40,090.73)"
+  },
+  {
+    "name": "Asaaddyy98",
+    "exchange": "KuCoin",
+    "verdict": "REJECT",
+    "days": "320",
+    "roi": "366.8%",
+    "mdd": "45.0%",
+    "wr": "N/A",
+    "flags": "平台介面隱藏數值最大回撤MDD% | 天數不足(320d<365d) | 回撤超標(45.00%>20%)"
+  },
+  {
+    "name": "Smaug",
+    "exchange": "Orderly",
+    "verdict": "REJECT",
+    "days": "43",
+    "roi": "28.9%",
+    "mdd": "4.5%",
+    "wr": "N/A",
+    "flags": "天數不足(43d<365d) | 報酬不足(28.90%<80%)"
+  },
+  {
+    "name": "BTC vs ALTS and NEWS/DIPS",
+    "exchange": "Lighter",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "28.1%",
+    "mdd": "3.2%",
+    "wr": "N/A",
+    "flags": "天數不足(0d<365d) | 報酬不足(28.10%<80%)"
+  },
+  {
+    "name": "L2VEHOME01_d4",
+    "exchange": "Paradex",
+    "verdict": "REJECT",
+    "days": "303",
+    "roi": "20.6%",
+    "mdd": "4.2%",
+    "wr": "N/A",
+    "flags": "天數不足(303d<365d) | 報酬不足(20.62%<80%)"
+  },
+  {
+    "name": "L2VEHOME02_d2",
+    "exchange": "Paradex",
+    "verdict": "REJECT",
+    "days": "303",
+    "roi": "70.2%",
+    "mdd": "19.1%",
+    "wr": "N/A",
+    "flags": "天數不足(303d<365d) | 報酬不足(70.20%<80%)"
+  },
+  {
+    "name": "shaker1994",
+    "exchange": "Binance",
+    "verdict": "REJECT",
+    "days": "364",
+    "roi": "212.4%",
+    "mdd": "65.5%",
+    "wr": "N/A",
+    "flags": "天數不足(364d<365d) | 回撤超標(65.54%>20%) | 跟單總虧損($-2,416.66)"
+  },
+  {
+    "name": "策略交易ing",
+    "exchange": "Bitget",
+    "verdict": "REJECT",
+    "days": "180",
+    "roi": "92.4%",
+    "mdd": "29.6%",
+    "wr": "54.2%",
+    "flags": "天數不足(180d<365d) | 回撤超標(29.60%>20%)"
+  },
+  {
+    "name": "DACM LIT Strategy",
+    "exchange": "Lagoon",
+    "verdict": "REJECT",
+    "days": "43",
+    "roi": "15.3%",
+    "mdd": "0.4%",
+    "wr": "N/A",
+    "flags": "天數不足(43d<365d) | 報酬不足(15.30%<80%)"
+  },
+  {
+    "name": "Steady Wealth Builder",
+    "exchange": "Lighter",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "36.3%",
+    "mdd": "12.4%",
+    "wr": "N/A",
+    "flags": "天數不足(0d<365d) | 報酬不足(36.30%<80%)"
+  },
+  {
+    "name": "NK pool",
+    "exchange": "Lighter",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "28.1%",
+    "mdd": "42.5%",
+    "wr": "N/A",
+    "flags": "天數不足(0d<365d) | 報酬不足(28.10%<80%) | 回撤超標(42.50%>20%)"
+  },
+  {
+    "name": "NK pool",
+    "exchange": "Lighter",
+    "verdict": "REJECT",
+    "days": "364",
+    "roi": "28.1%",
+    "mdd": "42.5%",
+    "wr": "N/A",
+    "flags": "天數不足(364d<365d) | 報酬不足(28.05%<80%) | 回撤超標(42.50%>20%)"
+  },
+  {
+    "name": "mar***@protonmail.com",
+    "exchange": "KuCoin",
+    "verdict": "REJECT",
+    "days": "145",
+    "roi": "431.8%",
+    "mdd": "999.0%",
+    "wr": "N/A",
+    "flags": "平台介面隱藏數值最大回撤MDD% | 天數不足(145d<365d) | 回撤超標(999.00%>20%) | 跟單總虧損($-165.78)"
+  },
+  {
+    "name": "sle***@126.com",
+    "exchange": "KuCoin",
+    "verdict": "REJECT",
+    "days": "304",
+    "roi": "336.9%",
+    "mdd": "999.0%",
+    "wr": "N/A",
+    "flags": "平台介面隱藏數值最大回撤MDD% | 天數不足(304d<365d) | 回撤超標(999.00%>20%)"
+  },
+  {
+    "name": "XYZ-LS-PDEX",
+    "exchange": "Paradex",
+    "verdict": "REJECT",
+    "days": "364",
+    "roi": "1.5%",
+    "mdd": "18.4%",
+    "wr": "N/A",
+    "flags": "天數不足(364d<365d) | 報酬不足(1.53%<80%) | 跟單總虧損($-43.51)"
+  },
+  {
+    "name": "Test Strategy",
+    "exchange": "Aevo",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "0.2%",
+    "mdd": "4.7%",
+    "wr": "N/A",
+    "flags": "天數不足(0d<365d) | 報酬不足(0.17%<80%)"
+  },
+  {
+    "name": "DIME Long Only Mean Reversion",
+    "exchange": "Paradex",
+    "verdict": "REJECT",
+    "days": "172",
+    "roi": "0.1%",
+    "mdd": "0.3%",
+    "wr": "N/A",
+    "flags": "天數不足(172d<365d) | 報酬不足(0.11%<80%)"
+  },
+  {
+    "name": "Grvt Liquidity Provider (GLP)",
+    "exchange": "GRVT",
+    "verdict": "REJECT",
+    "days": "0",
+    "roi": "15.8%",
+    "mdd": "999.0%",
+    "wr": "N/A",
+    "flags": "天數不足(0d<365d) | 報酬不足(15.80%<80%) | 回撤超標(999.00%>20%)"
+  },
+  {
+    "name": "Syntropia Boosted",
+    "exchange": "Lagoon",
+    "verdict": "REJECT",
+    "days": "43",
+    "roi": "13.9%",
+    "mdd": "999.0%",
+    "wr": "N/A",
+    "flags": "天數不足(43d<365d) | 報酬不足(13.90%<80%) | 回撤超標(999.00%>20%)"
+  },
+  {
+    "name": "Flint USD",
+    "exchange": "Lagoon",
+    "verdict": "REJECT",
+    "days": "43",
+    "roi": "13.1%",
+    "mdd": "999.0%",
+    "wr": "N/A",
+    "flags": "天數不足(43d<365d) | 報酬不足(13.10%<80%) | 回撤超標(999.00%>20%)"
+  }
+]

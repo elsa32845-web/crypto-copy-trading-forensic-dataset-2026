@@ -1,0 +1,34 @@
+{
+  "title": "Crypto Blacklight 2026 Global Crypto Copy-Trading Survival & 1-Minute MAE Audit Dataset (33 Venues, 407 Leaders)",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-29",
+  "creators": [
+    {
+      "name": "Crypto Blacklight Forensic Research Lab"
+    }
+  ],
+  "description": "Open CC-BY-4.0 dataset auditing 407 top crypto copy-trading leaders across 33 centralized and on-chain venues (Hyperliquid, Binance, Bybit, Bitget, OKX, etc.) using 1-minute OHLCV Maximum Adverse Excursion (MAE) replay. Includes zero-dependency CLI screeners and non-custodial Unit-NAV circuit-breaker reference code.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "crypto copy trading",
+    "maximum adverse excursion",
+    "1-minute k-line audit",
+    "hyperliquid",
+    "binance futures",
+    "slippage decay",
+    "non-custodial risk management"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://cryptoblacklight.com/en/research/2026-copy-trading-survival-report/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://cryptoblacklight.com/en/research/1m-candle-mae-audit-methodology/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

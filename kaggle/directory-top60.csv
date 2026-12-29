@@ -1,0 +1,61 @@
+name,exchange,verdict,days,roi,mdd,wr,flags
++convexity,Hyperliquid,PASS,482,98.5%,12.2%,N/A,
+凉鸭战神,Binance,CONDITIONAL,384,367.4%,19.9%,52.9%,"微型資金容量(AUM $2,430<$5,000)"
+[ Systemic Strategies ] ♾️ HyperGrowth ♾️,Hyperliquid,REJECT,475,270.9%,21.9%,N/A,回撤超標(21.90%>20%)
+BitRocket,Hyperliquid,REJECT,643,60.0%,3.7%,N/A,近30D年化APR虛高(293.8%)惟真實1Y複利TWR僅60.0% | 關聯錢包同策略兄弟庫爆倉(ETHernal同款Smart DCA暴跌-84.24%/MDD 91.34%) | 報酬不足(60.02%<80%)
+Shallow-Pair-Frog,OKX,REJECT,1131,315.9%,28.1%,52.9%,回撤超標(28.10%>20%)
+Exhausted-Gain-Agave,OKX,REJECT,607,785.1%,91.8%,45.5%,回撤超標(91.80%>20%)
+Gucky_4coin_2dot5x,Hyperliquid,REJECT,699,40.8%,2.5%,N/A,近1Y回撤達標(2.50%<=20%)惟全歷史初期回撤超標(AllTime 63.63%>20%) | 報酬不足(40.84%<80%)
+ETHbotic,Hyperliquid,REJECT,517,39.5%,0.3%,N/A,近30D年化APR虛高(193.5%)惟真實1Y複利TWR僅39.5% | 報酬不足(39.55%<80%)
+Solus Capital,Hyperliquid,REJECT,398,30.7%,1.4%,N/A,報酬不足(30.70%<80%)
+Passivbot Canon,Hyperliquid,REJECT,475,41.0%,9.0%,N/A,近30D年化APR虛高(86.0%)惟真實1Y複利TWR僅41.0% | 報酬不足(40.98%<80%)
+Buyback Spread Engine,Hyperliquid,REJECT,496,203.8%,47.3%,N/A,回撤超標(47.34%>20%)
+しねやボケェ！！！,Hyperliquid,REJECT,965,57.2%,13.5%,N/A,近1Y回撤達標(13.54%<=20%)惟全歷史初期回撤超標(AllTime 29.28%>20%) | 報酬不足(57.22%<80%)
+Crypto Plaza Relative Momentum Edge,Hyperliquid,REJECT,573,225.7%,54.3%,N/A,回撤超標(54.34%>20%)
+wmm.club | scalp-hype-long-2x,Hyperliquid,REJECT,419,76.4%,20.3%,N/A,近30D年化APR虛高(95.3%)惟真實1Y複利TWR僅76.4% | 報酬不足(76.39%<80%) | 回撤超標(20.34%>20%)
+Master Dust.,OKX,REJECT,492,173.4%,48.4%,53.9%,"回撤超標(48.40%>20%) | 跟單總虧損($-55,137.12)"
+Helix,Hyperliquid,REJECT,433,135.7%,39.2%,N/A,回撤超標(39.18%>20%)
+To the Moon Merchant,OKX,REJECT,1207,104.2%,50.2%,53.0%,回撤超標(50.20%>20%)
+Algotoria,OKX,REJECT,973,17.8%,19.4%,39.2%,"報酬不足(17.77%<80%) | 跟單總虧損($-14,091.63)"
+Xiaoyao Lee,OKX,REJECT,1427,22.5%,42.8%,56.0%,報酬不足(22.50%<80%) | 回撤超標(42.80%>20%)
+GoogleAI,Bitget,REJECT,0,12383.2%,0.0%,0.0%,"天數不足(0d<365d) | 跟單總虧損($-11,620.38)"
+Crypto-Holder,Bitget,REJECT,0,30777.1%,32.3%,80.0%,"天數不足(0d<365d) | 回撤超標(32.29%>20%) | 跟單總虧損($-37,768.87)"
+GoldWind,Bitget,REJECT,0,20017.3%,44.8%,96.7%,天數不足(0d<365d) | 回撤超標(44.79%>20%)
+ZERO TO WHALE × AXIONSIGNALS,Bybit,REJECT,0,4589.8%,29.9%,98.4%,天數不足(0d<365d) | 回撤超標(29.85%>20%) | 跟單總虧損($-154.96)
+warrior2025,Bitget,REJECT,0,593.3%,4.7%,42.9%,天數不足(0d<365d) | 跟單總虧損($-24.64)
+Agent-GPT6,Bitget,REJECT,0,8449.0%,75.6%,65.6%,"天數不足(0d<365d) | 回撤超標(75.63%>20%) | 跟單總虧損($-69,148.82)"
+Capys,BingX,REJECT,57,318.5%,6.0%,75.0%,偽長線篩選器漏洞(帳號>=360d但真實帶單僅57d) | 天數不足(57d<365d)
+Matzi,KuCoin,REJECT,197,462.7%,9.5%,N/A,平台介面隱藏數值最大回撤MDD% | 天數不足(197d<365d)
+Bezari,Bybit,REJECT,100,791.3%,17.1%,75.0%,疑似多帳號複製矩陣(同簡介同持倉) | 天數不足(100d<365d) | 跟單總虧損($-5.03)
+Think twice.,Bybit,REJECT,0,1531.2%,40.3%,88.8%,天數不足(0d<365d) | 回撤超標(40.34%>20%) | 跟單總虧損($-47.33)
+CryptoTweet,Bybit,REJECT,0,1336.7%,47.2%,87.1%,天數不足(0d<365d) | 回撤超標(47.22%>20%) | 跟單總虧損($-217.01)
+mr***7@gmail.com,BingX,REJECT,2,259.4%,9.2%,90.0%,偽長線篩選器漏洞(帳號>=360d但真實帶單僅2d) | 天數不足(2d<365d) | 跟單總虧損($-0.07)
+*******800,BingX,REJECT,3,489.4%,18.5%,84.8%,偽長線篩選器漏洞(帳號>=360d但真實帶單僅3d) | 天數不足(3d<365d) | 跟單總虧損($-22.99)
+Sky株式会社,Bitget,REJECT,350,145.0%,9.4%,65.5%,天數不足(350d<365d)
+CryptoFinix,Bybit,REJECT,0,1457.1%,97.4%,71.8%,"天數不足(0d<365d) | 回撤超標(97.43%>20%) | 跟單總虧損($-1,557.07)"
+lucky cat,Bybit,REJECT,0,184.5%,13.6%,52.8%,天數不足(0d<365d)
+Fire Ant,Toobit,REJECT,15,524.1%,40.3%,97.7%,隱藏自有本金(Assets Masked) | 天數不足(15d<365d) | 回撤超標(40.33%>20%)
+ha***e@gmail.com,BingX,REJECT,0,602.9%,49.5%,N/A,天數不足(0d<365d) | 回撤超標(49.46%>20%)
+无寂,Bitget,REJECT,0,1869.6%,163.9%,62.0%,天數不足(0d<365d) | 回撤超標(163.92%>20%)
+Trader弘,Bitget,REJECT,258,162.6%,15.8%,46.1%,天數不足(258d<365d)
+CFI BEST,Bitget,REJECT,180,291.9%,28.7%,64.6%,天數不足(180d<365d) | 回撤超標(28.68%>20%)
+AXIØN SIGNALS — TØURNAMENT,Bybit,REJECT,0,806.0%,87.9%,99.1%,"天數不足(0d<365d) | 回撤超標(87.88%>20%) | 跟單總虧損($-40,090.73)"
+Asaaddyy98,KuCoin,REJECT,320,366.8%,45.0%,N/A,平台介面隱藏數值最大回撤MDD% | 天數不足(320d<365d) | 回撤超標(45.00%>20%)
+Smaug,Orderly,REJECT,43,28.9%,4.5%,N/A,天數不足(43d<365d) | 報酬不足(28.90%<80%)
+BTC vs ALTS and NEWS/DIPS,Lighter,REJECT,0,28.1%,3.2%,N/A,天數不足(0d<365d) | 報酬不足(28.10%<80%)
+L2VEHOME01_d4,Paradex,REJECT,303,20.6%,4.2%,N/A,天數不足(303d<365d) | 報酬不足(20.62%<80%)
+L2VEHOME02_d2,Paradex,REJECT,303,70.2%,19.1%,N/A,天數不足(303d<365d) | 報酬不足(70.20%<80%)
+shaker1994,Binance,REJECT,364,212.4%,65.5%,N/A,"天數不足(364d<365d) | 回撤超標(65.54%>20%) | 跟單總虧損($-2,416.66)"
+策略交易ing,Bitget,REJECT,180,92.4%,29.6%,54.2%,天數不足(180d<365d) | 回撤超標(29.60%>20%)
+DACM LIT Strategy,Lagoon,REJECT,43,15.3%,0.4%,N/A,天數不足(43d<365d) | 報酬不足(15.30%<80%)
+Steady Wealth Builder,Lighter,REJECT,0,36.3%,12.4%,N/A,天數不足(0d<365d) | 報酬不足(36.30%<80%)
+NK pool,Lighter,REJECT,0,28.1%,42.5%,N/A,天數不足(0d<365d) | 報酬不足(28.10%<80%) | 回撤超標(42.50%>20%)
+NK pool,Lighter,REJECT,364,28.1%,42.5%,N/A,天數不足(364d<365d) | 報酬不足(28.05%<80%) | 回撤超標(42.50%>20%)
+mar***@protonmail.com,KuCoin,REJECT,145,431.8%,999.0%,N/A,平台介面隱藏數值最大回撤MDD% | 天數不足(145d<365d) | 回撤超標(999.00%>20%) | 跟單總虧損($-165.78)
+sle***@126.com,KuCoin,REJECT,304,336.9%,999.0%,N/A,平台介面隱藏數值最大回撤MDD% | 天數不足(304d<365d) | 回撤超標(999.00%>20%)
+XYZ-LS-PDEX,Paradex,REJECT,364,1.5%,18.4%,N/A,天數不足(364d<365d) | 報酬不足(1.53%<80%) | 跟單總虧損($-43.51)
+Test Strategy,Aevo,REJECT,0,0.2%,4.7%,N/A,天數不足(0d<365d) | 報酬不足(0.17%<80%)
+DIME Long Only Mean Reversion,Paradex,REJECT,172,0.1%,0.3%,N/A,天數不足(172d<365d) | 報酬不足(0.11%<80%)
+Grvt Liquidity Provider (GLP),GRVT,REJECT,0,15.8%,999.0%,N/A,天數不足(0d<365d) | 報酬不足(15.80%<80%) | 回撤超標(999.00%>20%)
+Syntropia Boosted,Lagoon,REJECT,43,13.9%,999.0%,N/A,天數不足(43d<365d) | 報酬不足(13.90%<80%) | 回撤超標(999.00%>20%)
+Flint USD,Lagoon,REJECT,43,13.1%,999.0%,N/A,天數不足(43d<365d) | 報酬不足(13.10%<80%) | 回撤超標(999.00%>20%)

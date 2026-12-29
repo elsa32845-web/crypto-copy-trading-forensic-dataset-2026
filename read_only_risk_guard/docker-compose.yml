@@ -1,0 +1,10 @@
+services:
+  blacklight-risk-guard:
+    build: .
+    container_name: blacklight-readonly-risk-guard
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    command: ["--self-test"]

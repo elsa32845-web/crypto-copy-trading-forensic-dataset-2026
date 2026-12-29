@@ -1,0 +1,71 @@
+{
+  "publisher": "Crypto Blacklight (幣圈驗鈔機) Research Lab",
+  "license": "CC-BY-4.0",
+  "updated_at": "2026-12-28",
+  "snapshot_date": "2026-12-22",
+  "venues_audited": 33,
+  "total_deep_audited_candidates": 407,
+  "strict_thresholds": {
+    "min_days": 365,
+    "min_roi_pct": 80,
+    "max_mdd_pct": 20
+  },
+  "strict_results": {
+    "pass": 1,
+    "conditional": 1,
+    "reject": 405,
+    "pass_rate_pct": 0.25
+  },
+  "active_snapshot_229": {
+    "disclosing_follower_pnl": 138,
+    "negative_follower_pnl_accounts": 58,
+    "negative_follower_pnl_share_pct": 42.0,
+    "negative_follower_pnl_total_usd": -2621662.27,
+    "positive_follower_pnl_accounts": 70,
+    "positive_follower_pnl_total_usd": 14442342.78,
+    "bot_copyable_accounts": 7,
+    "bot_copyable_share_pct": 3.1
+  },
+  "major_venues_summary": {
+    "Binance": {
+      "count": 81,
+      "pass_count": 0,
+      "conditional_count": 1,
+      "median_mdd": 32.9,
+      "median_roi": 103.89,
+      "neg_copier_count": 45
+    },
+    "Hyperliquid": {
+      "count": 79,
+      "pass_count": 1,
+      "conditional_count": 0,
+      "median_mdd": 22.52,
+      "median_roi": 19.1,
+      "neg_copier_count": 0
+    },
+    "OKX": {
+      "count": 45,
+      "pass_count": 0,
+      "conditional_count": 0,
+      "median_mdd": 19.4,
+      "median_roi": 6.67,
+      "neg_copier_count": 24
+    },
+    "Bybit": {
+      "count": 19,
+      "pass_count": 0,
+      "conditional_count": 0,
+      "median_mdd": 15.9,
+      "median_roi": 614.38,
+      "neg_copier_count": 7
+    },
+    "Bitget": {
+      "count": 13,
+      "pass_count": 0,
+      "conditional_count": 0,
+      "median_mdd": 16.41,
+      "median_roi": 1869.63,
+      "neg_copier_count": 4
+    }
+  }
+}
