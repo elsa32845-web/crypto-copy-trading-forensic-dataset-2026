@@ -1,11 +1,11 @@
 {
   "publisher": "Crypto Blacklight (幣圈驗鈔機) Research Lab",
   "license": "CC-BY-4.0",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "deep_1m_kline_audits": [
     {
       "slug": "hl-convexity-benchmark",
-      "name": "Hyperliquid +convexity Vault",
+      "name": "Protected Wave Core #A1 (Shield Benchmark)",
       "platform": "hyperliquid_vault",
       "status_light": "GREEN",
       "grade": "A",
@@ -179,16 +179,16 @@
   ],
   "census_case_studies": [
     {
-      "slug": "hyperliquid-hypergrowth",
+      "slug": "hyperliquid-protected-signal-a2",
       "exchange": "Hyperliquid",
-      "name": "Hyperliquid HyperGrowth Vault",
+      "name": "🔒 Factor Hedge Overlay #A2 (Protected · Alt-Shorts Mapped to SOL/ETH)",
       "verdict": "REJECT",
       "days": 475,
       "roi_pct": 270.9,
       "mdd_pct": 21.9,
       "aum_usd": 11097741.69,
       "copier_pnl_usd": 8191001.7,
-      "url": "https://cryptoblacklight.com/en/cases/hyperliquid-hypergrowth/"
+      "url": "https://cryptoblacklight.com/en/cases/hyperliquid-protected-signal-a2/"
     },
     {
       "slug": "hyperliquid-bitrocket",
@@ -275,16 +275,16 @@
       "url": "https://cryptoblacklight.com/en/cases/hyperliquid-citadel/"
     },
     {
-      "slug": "binance-liangya-zhanshen",
+      "slug": "binance-protected-watchlist-c1",
       "exchange": "Binance",
-      "name": "Binance Liangya ZhanShen (凉鸭战神)",
+      "name": "🔒 Binance Low-DD Watchlist #C1 (Protected · Micro-Capacity Cap)",
       "verdict": "CONDITIONAL",
       "days": 384,
       "roi_pct": 367.37,
       "mdd_pct": 19.88,
       "aum_usd": 2429.7,
       "copier_pnl_usd": 0.0,
-      "url": "https://cryptoblacklight.com/en/cases/binance-liangya-zhanshen/"
+      "url": "https://cryptoblacklight.com/en/cases/binance-protected-watchlist-c1/"
     },
     {
       "slug": "binance-btcba-spot",

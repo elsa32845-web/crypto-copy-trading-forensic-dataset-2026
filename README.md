@@ -8,7 +8,7 @@
 Open empirical dataset and 1-minute K-line Maximum Adverse Excursion (MAE) screening scripts published by **[Crypto Blacklight (幣圈驗鈔機)](https://cryptoblacklight.com/en/)**.
 
 ## Key Empirical Findings (December 2026 · 33 Venues · 407 Audited Leaders)
-- **Strict 1-Year Institutional Pass Rate (`>=365d`, `ROI>=80%`, `MDD<=20%`)**: **1 / 407 (0.25%)** (Hyperliquid `+convexity`), 1 Conditional (`凉鸭战神`), 405 Rejected (`99.51%`).
+- **Strict 1-Year Institutional Pass Rate (`>=365d`, `ROI>=80%`, `MDD<=20%`)**: **1 / 407 (0.25%)** (De-identified `Protected Wave Core #A1`), 1 Conditional (`Protected Watchlist #C1`), 405 Rejected (`99.51%`).
 - **Hidden Intraday 1m MAE vs. Official Closed MDD**: Nominal `3.69%–14.35%` closed MDD masked **`-68.97%` to `-72.13%`** intraday unrealized floating drawdown on 1-minute candles.
 - **Disclosed Copier PnL Reality (229-Leader Snapshot)**: Among 138 leaders disclosing copier PnL, **58 (42.0%)** caused net copier losses totaling **`-$2,621,662.27`**.
 - **Automated Bot Copyability**: Only **7 / 229 (3.1%)** qualified after execution-delay and Taker-fee decay screens.
